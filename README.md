@@ -66,6 +66,7 @@ Here's a general pathway for becoming a Shopify developer:
 - [Shopify Theme Inspector for Chrome](https://shopify.dev/themes/tools/theme-inspector)
 - [Shopify Lighthouse CLI](https://shopify.dev/themes/tools/lighthouse-ci)
 - [Dawn Reference Theme](https://shopify.dev/themes/tools/dawn)
+- [shopify-scripttag-audit](https://github.com/carthagesys/shopify-scripttag-audit) - Zero-dependency MIT CLI to passively audit legacy `asyncLoad` ScriptTags before March 1, 2027 (56 vendor rules, JSON/CSV/MD/PDF reports).
 
 ## Books️
 
